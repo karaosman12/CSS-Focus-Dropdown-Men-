@@ -1,0 +1,82 @@
+*{
+    margin: 0;
+}
+.menü-alanı{
+    display: inline-block;
+    position: relative;
+    margin: 15px 0 0 15px;
+    
+
+    
+}
+
+.üst-ul{
+    opacity: 0;
+    pointer-events: none;
+    display: flex;
+    flex-direction: column;
+    position: absolute;
+    top: 0;
+    left: 0;
+    background: #ff4000;
+    border-radius: 8px 0 0 8px;
+    
+    
+    
+    
+}
+
+
+.alt-ul{
+    opacity: 0;
+    pointer-events: none;
+    display: flex;
+    flex-direction: column;
+    position: absolute;
+    top: 0;
+    left: 100%;
+    background: #f28900;
+    height: 100%;
+    border-radius: 0 15px 15px 0;
+    padding-right: 10px;
+
+}
+
+.menü-alanı:focus-within >.üst-ul
+
+{
+    opacity: 1;
+    pointer-events: all;
+    
+    
+}
+.menü-alanı:focus-within >.btn{
+    opacity: 0;
+    pointer-events: none;
+}
+.üst-ul li a:focus + .alt-ul{
+    opacity: 1;
+    pointer-events: all;
+}
+.üst-ul li a:focus {
+    background: #bbff00;
+}
+
+li{
+    list-style: none;
+    margin-top: 10px;
+}
+
+a{
+    text-decoration: none;
+    color: #000;
+}
+
+.btn{
+    background: #ffffff;
+    border: 1px solid black;
+    transition: 0.3s ease;
+}
+.btn:hover{
+    box-shadow: 0 5px 15px #000000;
+}
